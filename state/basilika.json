@@ -1,0 +1,412 @@
+{
+  "last_success": "2026-12-24T10:57:38.831500+01:00",
+  "coverage": "2027-01-14",
+  "events": [
+    {
+      "start": "2026-12-24T22:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Feierliche Christmette",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Feierliche-Christmette-2026.12.24-00003/?instancedate=1798146000000"
+    },
+    {
+      "start": "2026-12-25T07:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-2026.12.25/?instancedate=1798180200000"
+    },
+    {
+      "start": "2026-12-25T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-2026.12.25-00001/?instancedate=1798185600000"
+    },
+    {
+      "start": "2026-12-25T10:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hochamt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hochamt-2026.12.25/?instancedate=1798191000000"
+    },
+    {
+      "start": "2026-12-25T14:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Feierliche Weihnachtsvesper",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Feierliche-Weihnachtsvesper-2026.12.25/?instancedate=1798203600000"
+    },
+    {
+      "start": "2026-12-26T07:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-2026.12.26-00001/?instancedate=1798266600000"
+    },
+    {
+      "start": "2026-12-26T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-2026.12.26/?instancedate=1798272000000"
+    },
+    {
+      "start": "2026-12-26T10:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hochamt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hochamt-2026.12.26/?instancedate=1798277400000"
+    },
+    {
+      "start": "2026-12-27T07:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00130/?instancedate=1798353000000"
+    },
+    {
+      "start": "2026-12-27T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00131/?instancedate=1798358400000"
+    },
+    {
+      "start": "2026-12-27T10:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hochamt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hochamt-00040/?instancedate=1798363800000"
+    },
+    {
+      "start": "2026-12-27T14:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Andacht",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Andacht-00041/?instancedate=1798376400000"
+    },
+    {
+      "start": "2026-12-28T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00111/?instancedate=1798441200000"
+    },
+    {
+      "start": "2026-12-28T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00112/?instancedate=1798444800000"
+    },
+    {
+      "start": "2026-12-29T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt (keine Antoniusandacht)",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-keine-Antoniusandacht-2026.12.29/?instancedate=1798527600000"
+    },
+    {
+      "start": "2026-12-29T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00112/?instancedate=1798531200000"
+    },
+    {
+      "start": "2026-12-30T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00129/?instancedate=1798614000000"
+    },
+    {
+      "start": "2026-12-30T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00112/?instancedate=1798617600000"
+    },
+    {
+      "start": "2026-12-30T17:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Jahresabschlussgottesdienst mit Orgel und Trompete für den CSU-Kreisverband",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Jahresabschlussgottesdienst-mit-Orgel-und-Trompete-fuer-den-CSU-Kreisverband-2026.12.30/?instancedate=1798646400000"
+    },
+    {
+      "start": "2026-12-31T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00129/?instancedate=1798700400000"
+    },
+    {
+      "start": "2026-12-31T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00112/?instancedate=1798704000000"
+    },
+    {
+      "start": "2026-12-31T14:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Jahresschlussandacht",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Jahresschlussandacht-2026.12.31-00003/?instancedate=1798722000000"
+    },
+    {
+      "start": "2027-01-01T07:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-2027.01.01/?instancedate=1798785000000"
+    },
+    {
+      "start": "2027-01-01T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-2027.01.01-00001/?instancedate=1798790400000"
+    },
+    {
+      "start": "2027-01-01T10:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hochamt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hochamt-2027.01.01-00004/?instancedate=1798795800000"
+    },
+    {
+      "start": "2027-01-01T14:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Segensfeier für Familien mit Kindern",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Segensfeier-fuer-Familien-mit-Kindern-2027.01.01/?instancedate=1798808400000"
+    },
+    {
+      "start": "2027-01-02T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00132/?instancedate=1798873200000"
+    },
+    {
+      "start": "2027-01-02T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1798876800000"
+    },
+    {
+      "start": "2027-01-03T07:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00133/?instancedate=1798957800000"
+    },
+    {
+      "start": "2027-01-03T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00134/?instancedate=1798963200000"
+    },
+    {
+      "start": "2027-01-03T10:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hochamt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hochamt-00041/?instancedate=1798968600000"
+    },
+    {
+      "start": "2027-01-03T14:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Andacht",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Andacht-00042/?instancedate=1798981200000"
+    },
+    {
+      "start": "2027-01-04T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00113/?instancedate=1799046000000"
+    },
+    {
+      "start": "2027-01-04T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1799049600000"
+    },
+    {
+      "start": "2027-01-05T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt mit Antoniusandacht",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-mit-Antoniusandacht-00043/?instancedate=1799132400000"
+    },
+    {
+      "start": "2027-01-05T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1799136000000"
+    },
+    {
+      "start": "2027-01-06T07:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt mit Segnung von Wasser, Salz, Kreide und Weihrauch",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-mit-Segnung-von-Wasser-Salz-Kreide-und-Weihrauch-2027.01.06/?instancedate=1799217000000"
+    },
+    {
+      "start": "2027-01-06T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt mit Segnung von Wasser, Salz, Kreide und Weihrauch",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-mit-Segnung-von-Wasser-Salz-Kreide-und-Weihrauch-2027.01.06-00001/?instancedate=1799222400000"
+    },
+    {
+      "start": "2027-01-06T10:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hochamt mit Segnung von Wasser, Salz, Kreide und Weihrauch",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hochamt-mit-Segnung-von-Wasser-Salz-Kreide-und-Weihrauch-2027.01.06/?instancedate=1799227800000"
+    },
+    {
+      "start": "2027-01-06T14:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Dreikönigsandacht",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Dreikoenigsandacht-2027.01.06/?instancedate=1799240400000"
+    },
+    {
+      "start": "2027-01-07T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00132/?instancedate=1799305200000"
+    },
+    {
+      "start": "2027-01-07T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1799308800000"
+    },
+    {
+      "start": "2027-01-08T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00132/?instancedate=1799391600000"
+    },
+    {
+      "start": "2027-01-08T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1799395200000"
+    },
+    {
+      "start": "2027-01-09T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00132/?instancedate=1799478000000"
+    },
+    {
+      "start": "2027-01-09T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1799481600000"
+    },
+    {
+      "start": "2027-01-10T07:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00133/?instancedate=1799562600000"
+    },
+    {
+      "start": "2027-01-10T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00134/?instancedate=1799568000000"
+    },
+    {
+      "start": "2027-01-10T10:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hochamt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hochamt-00041/?instancedate=1799573400000"
+    },
+    {
+      "start": "2027-01-10T14:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Andacht – letzte Andacht bis zur Fastenzeit",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Andacht-letzte-Andacht-bis-zur-Fastenzeit-2027.01.10/?instancedate=1799586000000"
+    },
+    {
+      "start": "2027-01-11T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00113/?instancedate=1799650800000"
+    },
+    {
+      "start": "2027-01-11T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1799654400000"
+    },
+    {
+      "start": "2027-01-12T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt mit Antoniusandacht",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-mit-Antoniusandacht-00043/?instancedate=1799737200000"
+    },
+    {
+      "start": "2027-01-12T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1799740800000"
+    },
+    {
+      "start": "2027-01-13T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00132/?instancedate=1799823600000"
+    },
+    {
+      "start": "2027-01-13T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1799827200000"
+    },
+    {
+      "start": "2027-01-14T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00132/?instancedate=1799910000000"
+    },
+    {
+      "start": "2027-01-14T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1799913600000"
+    }
+  ]
+}

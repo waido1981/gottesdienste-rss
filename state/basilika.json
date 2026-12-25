@@ -1,14 +1,7 @@
 {
-  "last_success": "2026-12-24T19:51:25.542910+01:00",
-  "coverage": "2027-01-14",
+  "last_success": "2026-12-25T07:15:41.203614+01:00",
+  "coverage": "2027-01-15",
   "events": [
-    {
-      "start": "2026-12-24T22:00:00+01:00",
-      "place": "Basilika Vierzehnheiligen",
-      "title": "Feierliche Christmette",
-      "detail": "",
-      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Feierliche-Christmette-2026.12.24-00003/?instancedate=1798146000000"
-    },
     {
       "start": "2026-12-25T07:30:00+01:00",
       "place": "Basilika Vierzehnheiligen",
@@ -407,6 +400,20 @@
       "title": "Hl. Messe",
       "detail": "",
       "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1799913600000"
+    },
+    {
+      "start": "2027-01-15T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00132/?instancedate=1799996400000"
+    },
+    {
+      "start": "2027-01-15T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1800000000000"
     }
   ]
 }

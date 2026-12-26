@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-26T07:03:27.935568+01:00",
-  "coverage": "2027-01-08",
+  "last_success": "2026-12-26T14:17:41.230862+01:00",
+  "coverage": "2027-01-09",
   "events": [
     {
       "start": "2026-12-27T10:15:00+01:00",
@@ -29,6 +29,13 @@
       "title": "Wort-Gottes-Feier",
       "detail": "mit Aussendung der Sternsinger",
       "url": "https://pfarrei-lichtenfels.de/gottesdienste/Gottesdienstordnung/gottesdienste-im-detail/Wort-Gottes-Feier-2027.01.03-00018/?instancedate=1798967700000"
+    },
+    {
+      "start": "2027-01-09T18:00:00+01:00",
+      "place": "Mistelfeld St. Andreas",
+      "title": "Eucharistiefeier",
+      "detail": "",
+      "url": "https://pfarrei-lichtenfels.de/gottesdienste/Gottesdienstordnung/gottesdienste-im-detail/Eucharistiefeier-2027.01.09-00018/?instancedate=1799514000000"
     }
   ]
 }

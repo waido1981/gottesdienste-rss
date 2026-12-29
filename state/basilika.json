@@ -1,14 +1,7 @@
 {
-  "last_success": "2026-12-28T23:35:18.842677+01:00",
-  "coverage": "2027-01-21",
+  "last_success": "2026-12-29T08:17:17.709204+01:00",
+  "coverage": "2027-01-22",
   "events": [
-    {
-      "start": "2026-12-29T08:00:00+01:00",
-      "place": "Basilika Vierzehnheiligen",
-      "title": "Amt (keine Antoniusandacht)",
-      "detail": "",
-      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-keine-Antoniusandacht-2026.12.29/?instancedate=1798527600000"
-    },
     {
       "start": "2026-12-29T09:00:00+01:00",
       "place": "Basilika Vierzehnheiligen",
@@ -414,6 +407,13 @@
       "title": "Hl. Messe",
       "detail": "",
       "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1800518400000"
+    },
+    {
+      "start": "2027-01-22T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00132/?instancedate=1800601200000"
     }
   ]
 }

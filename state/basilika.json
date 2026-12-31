@@ -1,28 +1,7 @@
 {
-  "last_success": "2026-12-31T07:36:44.072324+01:00",
-  "coverage": "2027-01-23",
+  "last_success": "2026-12-31T20:56:00.025650+01:00",
+  "coverage": "2027-01-25",
   "events": [
-    {
-      "start": "2026-12-31T08:00:00+01:00",
-      "place": "Basilika Vierzehnheiligen",
-      "title": "Amt",
-      "detail": "",
-      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00129/?instancedate=1798700400000"
-    },
-    {
-      "start": "2026-12-31T09:00:00+01:00",
-      "place": "Basilika Vierzehnheiligen",
-      "title": "Hl. Messe",
-      "detail": "",
-      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00112/?instancedate=1798704000000"
-    },
-    {
-      "start": "2026-12-31T14:00:00+01:00",
-      "place": "Basilika Vierzehnheiligen",
-      "title": "Jahresschlussandacht",
-      "detail": "",
-      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Jahresschlussandacht-2026.12.31-00003/?instancedate=1798722000000"
-    },
     {
       "start": "2027-01-01T07:30:00+01:00",
       "place": "Basilika Vierzehnheiligen",
@@ -414,6 +393,34 @@
       "title": "Dank- und Bittmesse der Freiwilligen Feuerwehr Schönbrunn",
       "detail": "",
       "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Dank-und-Bittmesse-der-Freiwilligen-Feuerwehr-Schoenbrunn-2027.01.23/?instancedate=1800712800000"
+    },
+    {
+      "start": "2027-01-24T07:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00133/?instancedate=1800772200000"
+    },
+    {
+      "start": "2027-01-24T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00134/?instancedate=1800777600000"
+    },
+    {
+      "start": "2027-01-24T10:30:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hochamt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hochamt-00041/?instancedate=1800783000000"
+    },
+    {
+      "start": "2027-01-25T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00113/?instancedate=1800860400000"
     }
   ]
 }

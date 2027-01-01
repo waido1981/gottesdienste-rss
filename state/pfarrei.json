@@ -1,14 +1,7 @@
 {
-  "last_success": "2027-01-01T08:05:24.920982+01:00",
-  "coverage": "2027-01-14",
+  "last_success": "2027-01-01T20:56:49.574711+01:00",
+  "coverage": "2027-01-15",
   "events": [
-    {
-      "start": "2027-01-01T17:00:00+01:00",
-      "place": "Klosterlangheim St. Michael",
-      "title": "Eucharistiefeier",
-      "detail": "mit Aussendung der Sternsinger",
-      "url": "https://pfarrei-lichtenfels.de/gottesdienste/Gottesdienstordnung/gottesdienste-im-detail/Eucharistiefeier-2027.01.01-00032/?instancedate=1798819200000"
-    },
     {
       "start": "2027-01-03T10:15:00+01:00",
       "place": "Mistelfeld St. Andreas",

@@ -1,21 +1,7 @@
 {
-  "last_success": "2027-01-02T07:35:45.896860+01:00",
-  "coverage": "2027-01-27",
+  "last_success": "2027-01-02T19:30:04.799135+01:00",
+  "coverage": "2027-01-28",
   "events": [
-    {
-      "start": "2027-01-02T08:00:00+01:00",
-      "place": "Basilika Vierzehnheiligen",
-      "title": "Amt",
-      "detail": "",
-      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00132/?instancedate=1798873200000"
-    },
-    {
-      "start": "2027-01-02T09:00:00+01:00",
-      "place": "Basilika Vierzehnheiligen",
-      "title": "Hl. Messe",
-      "detail": "",
-      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1798876800000"
-    },
     {
       "start": "2027-01-03T07:30:00+01:00",
       "place": "Basilika Vierzehnheiligen",
@@ -421,6 +407,20 @@
       "title": "Amt",
       "detail": "",
       "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00132/?instancedate=1801033200000"
+    },
+    {
+      "start": "2027-01-27T09:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Hl. Messe",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Hl.-Messe-00114/?instancedate=1801036800000"
+    },
+    {
+      "start": "2027-01-28T08:00:00+01:00",
+      "place": "Basilika Vierzehnheiligen",
+      "title": "Amt",
+      "detail": "",
+      "url": "https://vierzehnheiligen.de/gottesdienste/aktuelle-gottesdienstordnung/gottesdienste/Amt-00132/?instancedate=1801119600000"
     }
   ]
 }
